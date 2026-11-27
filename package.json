@@ -19,6 +19,6 @@
   "type": "commonjs",
   "dependencies": {
     "cors": "^2.8.6",
-    "morgan": "^1.11.0"
+    "morgan": "^1.12.1"
   }
 }
