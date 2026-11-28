@@ -12,4 +12,7 @@ const launch = {
 };
 
 launches.set(launch.flightNumber, launch);
-launches.get(100);
+
+module.exports = {
+  launches,
+};
