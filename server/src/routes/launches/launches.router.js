@@ -7,6 +7,6 @@ const {
 const launchesRouter = express.Router();
 
 launchesRouter.get("/", httpGetAllLaunches);
-launchesRouter.post("/launches", httpAddNewLaunch);
+launchesRouter.post("/", httpAddNewLaunch);
 
 module.exports = launchesRouter;

@@ -7,7 +7,7 @@ const httpGetAllLaunches = (req, res) => {
 const httpAddNewLaunch = (req, res) => {
   const launch = req.body;
   launch.launchDate = new Date(launch.launchDate);
-  addNewLaunch(lauch);
+  addNewLaunch(launch);
   return res.status(201).json(launch);
 };
 
