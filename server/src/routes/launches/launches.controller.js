@@ -2,6 +2,7 @@ const {
   getAllLaunches,
   addNewLaunch,
   existsLaunch,
+  abortLaunch,
 } = require("../../models/launches.model");
 
 const httpGetAllLaunches = (req, res) => {
@@ -35,7 +36,7 @@ const httpAddNewLaunch = (req, res) => {
 };
 
 const httpAbortLaunch = (req, res) => {
-  const launchId = req.params.id;
+  const launchId = +req.params.id;
 
   // If launch doesn't exist
   if (!existsLaunch(launchId)) {
@@ -45,6 +46,7 @@ const httpAbortLaunch = (req, res) => {
   }
 
   // If launch does exist
+  const aborted = abortLaunch(launchId);
   return res.status(200).json(aborted);
 };
 

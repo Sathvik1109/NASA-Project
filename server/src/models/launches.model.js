@@ -36,7 +36,13 @@ const existsLaunch = (launchId) => {
   return launches.has(launchId);
 };
 
-const abortLaunch = (launch) => {};
+const abortLaunch = (launchId) => {
+  const aborted = launches.get(launchId);
+  aborted.upcoming = false;
+  aborted.success = false;
+
+  return aborted;
+};
 
 module.exports = {
   getAllLaunches,
