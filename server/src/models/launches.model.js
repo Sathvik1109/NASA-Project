@@ -32,7 +32,15 @@ const addNewLaunch = (launch) => {
   );
 };
 
+const existsLaunch = (launchId) => {
+  return launches.has(launchId);
+};
+
+const abortLaunch = (launch) => {};
+
 module.exports = {
   getAllLaunches,
   addNewLaunch,
+  existsLaunch,
+  abortLaunch,
 };
